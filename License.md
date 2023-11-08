@@ -4,4 +4,4 @@
 |456.789 |2019|
 |987.645 |2020|
 
-Update by developer <sup>Jouru Kolokai</sup>
+Update by developer <span style="background-color:red;">Jouru Kolokai</span>
